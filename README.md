@@ -6,6 +6,6 @@
 
 如果我的项目或分享对你有帮助，欢迎请我喝杯咖啡：
 
-- 爱发电：https://afdian.com/a/你的ID
+- 爱发电：https://afdian.com/a/GGGGinnnnn
 
 赞助纯属自愿，不换取任何服务或权益，感谢每一份支持。
